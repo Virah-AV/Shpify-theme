@@ -54,10 +54,10 @@
               <th scope="row">Overall Dimensions</th>
               <td>{{ section.settings.overall_dimensions }}</td>
             </tr>
-            <tr>
+            {%- unless section.settings.clearance_below == blank or section.settings.clearance_below == "N/A" -%}<tr>
               <th scope="row">Clearance Below Tabletop</th>
               <td>{{ section.settings.clearance_below }}</td>
-            </tr>
+            </tr>{%- endunless -%}
             <tr>
               <th scope="row">Product Net Weight</th>
               <td>{{ section.settings.net_weight }}</td>

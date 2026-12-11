@@ -153,7 +153,7 @@
         "width_label": "80 cm",
         "depth_label": "80 cm",
         "overall_dimensions": "80 x 80 x 70 cm (W x D x H)",
-        "clearance_below": "70 cm",
+        "clearance_below": "",
         "net_weight": "10 kg",
         "max_load": "50 kg",
         "package_dimensions": "88 x 83 x 9 cm (folded flat)",

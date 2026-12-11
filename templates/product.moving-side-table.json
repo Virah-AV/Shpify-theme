@@ -51,7 +51,7 @@
           "type": "feature",
           "settings": {
             "heading": "Product features",
-            "content": "<p><strong>Compact C-Shaped Design</strong>: Slides easily under sofas or beds for space-saving use as a snack, laptop, or reading table.</p><p><strong>Integrated Magazine Pocket</strong>: Tan leather-like pouch holds magazines, books, remotes, or pens, with V-shaped rack for organized storage.</p><p><strong>Smooth Mobility</strong>: Four caster wheels (two often lockable) allow effortless repositioning without floor scratches.</p><p><strong>Multi-Tier Storage</strong>: Top shelf for drinks/books, lower shelf for magazines, and pocket for small items; load capacity up to 44 lbs on top.</p><p><strong>Stylish Office/Waiting Area Fit</strong>: Pairs with brochures, plants, or decor for lobbies, as seen in hospitality settings.</p>",
+            "content": "<p><strong>Compact C-Shaped Design</strong>: Slides easily under sofas or beds for space-saving use as a snack, laptop, or reading table.</p><p><strong>Integrated Magazine Pocket</strong>: Tan leather-like pouch holds magazines, books, remotes, or pens, with V-shaped rack for organized storage.</p><p><strong>Smooth Mobility</strong>: Four caster wheels allow effortless repositioning without floor scratches.</p><p><strong>Multi-Tier Storage</strong>: Top shelf for drinks/books, lower shelf for magazines, and pocket for small items; load capacity up to 44 lbs on top.</p><p><strong>Stylish Office/Waiting Area Fit</strong>: Pairs with brochures, plants, or decor for lobbies, as seen in hospitality settings.</p>",
             "page": "product-features"
           }
         }
@@ -77,7 +77,7 @@
           "type": "panel",
           "settings": {
             "heading": "Materials and care",
-            "content": "<p>Crafted from powder-coated metal frame for rust resistance, engineered wood top (often cherry or beech), and faux leather pocket for durability.</p><p><strong>Daily Cleaning</strong>: Dust with a soft, lint-free microfiber cloth; wipe spills with slightly damp cloth and mild soap, then dry immediately.</p><p><strong>Polishing</strong>: Apply wood-safe polish quarterly in circular motions for shine; avoid excess moisture to prevent warping.</p><p><strong>Maintenance Tips</strong>: Keep away from direct sun/heat; lock wheels when stationary; no harsh chemicals or abrasives.</p><p></p>",
+            "content": "<p>Crafted from powder-coated metal frame for rust resistance, engineered wood top, and faux leather pocket for durability.</p><p><strong>Daily Cleaning</strong>: Dust with a soft, lint-free microfiber cloth; wipe spills with slightly damp cloth and mild soap, then dry immediately.</p><p><strong>Polishing</strong>: Apply wood-safe polish quarterly in circular motions for shine; avoid excess moisture to prevent warping.</p><p><strong>Maintenance Tips</strong>: Keep away from direct sun/heat; lock wheels when stationary; no harsh chemicals or abrasives.</p><p></p>",
             "page": "materials-and-care"
           }
         }
